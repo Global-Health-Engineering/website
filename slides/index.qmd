@@ -4,7 +4,18 @@ title: "{{< fa display >}} Slides"
 resources:
   - rdc-2026.html
   - enhancer-2026.html
+  - swissrn-2026.html
 ---
+
+## Swiss Reproducibility Network Annual Meeting 2026 - Lugano
+
+SwissRN local node update: three months off, and what came after. 10 December 2026.
+
+[View slides in full screen](swissrn-2026.html) | [Download slides as PDF](https://github.com/Global-Health-Engineering/website/raw/main/slides/swissrn-2026.pdf) | [Declaration of AI use](https://github.com/Global-Health-Engineering/talk-swissrn-2026/blob/main/AI-USE.md) | [Source of the slides](https://github.com/Global-Health-Engineering/talk-swissrn-2026)
+
+```{=html}
+<iframe class="slide-deck" loading="lazy" src="swissrn-2026.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
 
 ## EnhanceR Symposium 2026 - PSI Villigen
 
